@@ -66,11 +66,3 @@ Understood the purpose of canonical URLs, robots.txt and XML sitemaps in website
 ## Conclusion
 
 Day 7 helped me understand the technical side of SEO. I learned how canonical tags, robots.txt and XML sitemaps support search engine crawling and website URL management.
-
----
-
-| XML Sitemap | robots.txt |
-|---|---|
-| ![XML sitemap](assets/06-xml-sitemap.jpeg) | ![robots txt](assets/07-robots-txt.jpeg) |
-
-*Evidence: XML sitemap and robots.txt configuration reviewed during the technical SEO activity.*
