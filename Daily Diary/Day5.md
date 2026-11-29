@@ -65,9 +65,3 @@ Understood how keyword relevance and search intent help match website content wi
 ## Conclusion
 
 Day 5 helped me understand the basic concepts of SEO and the importance of keyword research. I also learned how tools like Ubersuggest, Semrush and AI-assisted research can help identify relevant keywords for healthcare-related website content.
-
----
-
-![Ubersuggest keyword research](assets/02-keyword-research-ubersuggest.jpeg)
-
-*Evidence: Ubersuggest keyword research for "Care Plan Management".* 
