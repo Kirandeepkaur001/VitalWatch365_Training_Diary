@@ -1,5 +1,5 @@
 
-# 23 June 2026 (Tuesday)
+# Day 2 – 23 June 2026 (Tuesday)
 
 ## Live Project Onboarding – VitalWatch365 & Baseline Website SEO Audit Using SEOquake
 
