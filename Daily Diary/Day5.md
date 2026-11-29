@@ -25,7 +25,7 @@ The objective of Day 5 was to understand the fundamentals of Search Engine Optim
 
 ### 2. Understanding Search Results and Search Intent
 
-- Explored Search Engine Results Pages (SERPs).
+- Explored Search Engine Results Pages.
 - Learned about different types of search intent.
 - Understood that users search for information, products, services or specific websites.
 - Learned why understanding search intent is important before selecting keywords.
