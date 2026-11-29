@@ -5,8 +5,6 @@
 
 **Training Organization:** Sensation Software Solutions Pvt. Ltd., Mohali
 
-**Training Domain:** Digital Marketing with Artificial Intelligence
-
 **Live Project:** [VitalWatch365](https://vitalwatch365.com/)
 
 ---
