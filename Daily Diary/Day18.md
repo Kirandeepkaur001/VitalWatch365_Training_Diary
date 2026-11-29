@@ -1,7 +1,7 @@
 
 # Day 18 – 15 July 2026 (Wednesday)
 
-## Full-Scale Website Auditing with Semrush, SERP Review & Infographic Promotion
+## Full-Scale Website Auditing with Semrush & Infographic Promotion
 
 ---
 
