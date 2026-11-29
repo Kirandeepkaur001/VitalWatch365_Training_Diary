@@ -80,7 +80,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 9 | 02 July 2026 | Off-Page SEO – Profile Creation, Backlinks & Social Bookmarking | [View Day 9](Daily%20Diary/Day9.md) |
 | 10 | 03 July 2026 | Off-Page SEO – Healthcare Directory Submissions & Business Listings | [View Day 10](Daily%20Diary/Day10.md) |
 | 11 | 06 July 2026 | AI-Assisted Healthcare Research, Business Listings & Patient-Related Q&A Topics | [View Day 11](Daily%20Diary/Day11.md) |
-| 12 | 07 July 2026 | Healthcare Content Marketing – Long-Form Articles, Blogs & AI-Assisted Editing | [View Day 12](Daily%20Diary/Day12.md) |
+| 12 | 07 July 2026 | Healthcare Content Marketing – Long-Form Articles, Blogs | [View Day 12](Daily%20Diary/Day12.md) |
 | 13 | 08 July 2026 | Off-Page SEO – Article Submission on External Publishing Platforms | [View Day 13](Daily%20Diary/Day13.md) |
 | 14 | 09 July 2026 | Web 2.0 Content Distribution & Backlink Profile Auditing | [View Day 14](Daily%20Diary/Day14.md) |
 | 15 | 10 July 2026 | Visual Marketing & Healthcare Graphic Design Using Canva | [View Day 15](Daily%20Diary/Day15.md) |
