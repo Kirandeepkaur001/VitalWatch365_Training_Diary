@@ -1,6 +1,6 @@
 # TRCS102
 
-AI-Powered Patient Acquisition & Digital Marketing Strategy – Industrial Training
+AI-Powered Patient Acquisition & Digital Marketing Strategy
 
 Training Organization: Sensation Software Solutions Pvt. Ltd., Mohali
 
