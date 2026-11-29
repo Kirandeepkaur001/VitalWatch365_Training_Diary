@@ -1,7 +1,7 @@
 
 # Day 12 – 07 July 2026 (Tuesday)
 
-## Content Marketing in SEO – Long-Form Articles, Blogs, Keyword Placement & AI-Assisted Editing
+## Content Marketing in SEO – Long-Form Articles, Blogs
 
 ---
 
