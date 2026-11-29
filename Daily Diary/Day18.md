@@ -20,7 +20,7 @@ The objective of Day 18 was to review the organic keyword visibility of VitalWat
 
 ### 2. Reviewing Search Engine Results Pages
 
-- Explored Search Engine Results Pages (SERPs).
+- Explored Search Engine Results Pages.
 - Studied how websites appear in organic search results.
 - Reviewed the information displayed in search listings.
 - Understood why relevant page titles and descriptions are important in search results.
