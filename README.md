@@ -1,4 +1,4 @@
-# TRCS102
+TRCS102
 
 AI-Powered Patient Acquisition & Digital Marketing Strategy
 
@@ -16,6 +16,8 @@ This repository documents the practical work, activities, tools and learning out
 
 The training was based on the live healthcare project VitalWatch365 and focused on understanding and applying digital marketing strategies to improve website visibility, reach relevant audiences and support patient acquisition.
 
+---
+
 Project Overview
 
 Project Title: AI-Powered Patient Acquisition & Digital Marketing Strategy
@@ -25,6 +27,8 @@ Project Website: "https://vitalwatch365.com/" (https://vitalwatch365.com/)
 VitalWatch365 is a digital healthcare platform focused on remote patient monitoring, remote physical therapy and care plan management.
 
 The project involved website analysis, healthcare keyword research, SEO optimization, backlink building, content development, visual marketing, social media promotion, email marketing and website performance analysis. Artificial Intelligence tools were also explored to support research, content planning and digital marketing activities.
+
+---
 
 Objectives
 
@@ -36,6 +40,8 @@ Objectives
 - Explore social media, email marketing and digital advertising.
 - Understand website traffic, search performance and audience engagement.
 - Explore AI-assisted tools for research and marketing activities.
+
+---
 
 Topics Covered
 
@@ -55,6 +61,8 @@ Topics Covered
 - Google Ads and Digital Advertising
 - Social Media Marketing
 - Email Marketing
+
+---
 
 Daily Training Diary
 
@@ -85,6 +93,8 @@ Day| Date| Training Topic| Report
 22| 21 July 2026| LinkedIn Marketing, Professional Brand Communication & B2B Carousel Design| "View Day 22" (Daily%20Diary/Day22.md)
 23| 22 July 2026| X (Twitter) Brand Communication, Email Marketing & Institutional Assessment| "View Day 23" (Daily%20Diary/Day23.md)
 
+---
+
 Weekly Progress & Milestones
 
 Week| Duration| Major Activities
@@ -93,6 +103,8 @@ Week 2| 29 June–03 July| On-page SEO, technical SEO, schema markup, profile cr
 Week 3| 06–10 July| AI-assisted research, healthcare content creation, article submissions, backlink auditing and visual marketing
 Week 4| 13–17 July| Google Search Console, Google Analytics, Semrush website auditing, keyword research and Google Ads
 Week 5| 20–22 July| Instagram, Facebook, LinkedIn, X, email marketing and institutional assessment
+
+---
 
 Tools & Technologies Used
 
@@ -110,6 +122,8 @@ Social Media| Instagram, Facebook, LinkedIn, X
 Email Marketing| Mailchimp
 Backlink Tracking| Google Sheets and SEO Analysis Tools
 
+---
+
 Learning Outcomes
 
 - Gained practical understanding of digital marketing and healthcare marketing.
@@ -123,6 +137,8 @@ Learning Outcomes
 - Learned to interpret website search performance and traffic analytics.
 - Explored social media marketing, email marketing and Google Ads.
 - Understood how AI tools can assist with research, planning and content development.
+
+---
 
 Conclusion
 
