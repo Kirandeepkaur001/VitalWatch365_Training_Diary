@@ -54,7 +54,7 @@ Prepared and organized healthcare content ideas and research prompts for article
 
 ## Work Record
 
-A healthcare article topic list and content outlines prepared for further article development.
+![Healthcare Content Outline](day-12-content-outline.jpg)
 
 ## Learning Outcome
 
