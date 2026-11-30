@@ -53,7 +53,7 @@ Organized healthcare-related research questions and topic ideas for later conten
 
 ## Work Record
 
-AI-assisted healthcare topic research notes containing informational and commercial questions related to care plan management.
+![AI-Assisted Healthcare Research](day-11-ai-research-prompts.jpg)
 
 ## Learning Outcome
 
