@@ -53,7 +53,7 @@ Worked on profile creation and social bookmarking records and organized the subm
 
 ## Work Record
 
-Profile creation and social bookmarking records containing platform details and available submission information.
+![Profile Creation Records](day-09-profile-creation.jpg)
 
 ## Learning Outcome
 
