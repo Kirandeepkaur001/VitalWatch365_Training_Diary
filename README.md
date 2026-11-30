@@ -90,7 +90,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 19 | 16 July 2026 | Geo-Targeted Healthcare Keyword Research – USA & International Search Visibility | [View Day 19](Daily%20Diary/Day19.md) |
 | 20 | 17 July 2026 | Google Ads Campaign Exploration, Advertising Formats & Project Documentation | [View Day 20](Daily%20Diary/Day20.md) |
 | 21 | 20 July 2026 | Instagram & Facebook Marketing – Healthcare Content Strategy and Reel Production | [View Day 21](Daily%20Diary/Day21.md) |
-| 22 | 21 July 2026 | LinkedIn Marketing, Professional Brand Communication & B2B Carousel Design | [View Day 22](Daily%20Diary/Day22.md) |
+| 22 | 21 July 2026 | LinkedIn Marketing, Professional Brand Communication & Carousel Design | [View Day 22](Daily%20Diary/Day22.md) |
 | 23 | 22 July 2026 | X (Twitter) Brand Communication, Email Marketing & Institutional Assessment | [View Day 23](Daily%20Diary/Day23.md) |
 
 ---
