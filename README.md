@@ -76,7 +76,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 5 | 26 June 2026 | SEO Fundamentals & Healthcare Keyword Research Using Ubersuggest, Semrush and AI Prompts | [View Day 5](Daily%20Diary/Day5.md) |
 | 6 | 29 June 2026 | On-Page SEO – Meta Titles, Descriptions, Heading Hierarchy, Internal Links & Image Alt Text | [View Day 6](Daily%20Diary/Day6.md) |
 | 7 | 30 June 2026 | Technical SEO – Canonical Tags, Robots.txt & XML Sitemaps | [View Day 7](Daily%20Diary/Day7.md) |
-| 8 | 01 July 2026 | Structured Data – JSON-LD Schema Markup & Open Graph Metadata | [View Day 8](Daily%20Diary/Day8.md) |
+| 8 | 01 July 2026 | Structured Data – Schema Markup & Open Graph Metadata | [View Day 8](Daily%20Diary/Day8.md) |
 | 9 | 02 July 2026 | Off-Page SEO – Profile Creation, Backlinks & Social Bookmarking | [View Day 9](Daily%20Diary/Day9.md) |
 | 10 | 03 July 2026 | Off-Page SEO – Healthcare Directory Submissions & Business Listings | [View Day 10](Daily%20Diary/Day10.md) |
 | 11 | 06 July 2026 | AI-Assisted Healthcare Research, Business Listings & Patient-Related Q&A Topics | [View Day 11](Daily%20Diary/Day11.md) |
