@@ -1,7 +1,7 @@
 
 # Day 10 – 03 July 2026 (Friday)
 
-## Off-Page SEO – Niche Directory Submissions & Local Business Listings
+## Off-Page SEO – Directory Submissions & Local Business Listings
 
 ---
 
@@ -48,7 +48,7 @@ Researched relevant directory platforms and maintained records of directory and 
 
 ## Work Record
 
-Directory submission records and business-listing information maintained for project documentation.
+![Directory Submission](day-10-directory-submission.png)
 
 ## Learning Outcome
 
