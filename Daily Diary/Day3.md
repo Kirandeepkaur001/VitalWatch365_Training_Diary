@@ -1,13 +1,13 @@
 
 # Day 3 – 24 June 2026 (Wednesday)
 
-## WordPress CMS Architecture – Admin Dashboard, Pages vs. Posts & Responsive Themes
+## WordPress – Admin Dashboard, Pages vs. Posts & Responsive Themes
 
 ---
 
 ## Introduction
 
-The training session focused on understanding **WordPress**, a Content Management System (CMS) used to create and manage website content. The main purpose was to explore the WordPress administration dashboard and understand how website pages, posts, media and themes are managed.
+The training session focused on understanding **WordPress**, a Content Management System used to create and manage website content. The main purpose was to explore the WordPress administration dashboard and understand how website pages, posts, media and themes are managed.
 
 The session also explained how proper website content management supports the digital marketing and SEO requirements of the live project **VitalWatch365**.
 
