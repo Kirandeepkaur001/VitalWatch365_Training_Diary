@@ -1,7 +1,7 @@
 
 # Day 8 – 01 July 2026 (Wednesday)
 
-## Structured Data & Social Metadata – JSON-LD Schema Markup, Open Graph & Social Cards
+## Structured Data & Social Metadata – Schema Markup, Open Graph & Social Cards
 
 ---
 
