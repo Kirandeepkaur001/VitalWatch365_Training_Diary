@@ -71,7 +71,7 @@ The following table provides access to the day-wise activities, practical work, 
 |:---:|:---:|---|:---:|
 | 1 | 22 June 2026 | Industrial Training Orientation, Organizational Overview & Fundamentals of Digital Marketing Plus AI | [View Day 1](Daily%20Diary/Day1.md) |
 | 2 | 23 June 2026 | Live Project Onboarding – VitalWatch365 & Baseline Website SEO Audit Using SEOquake | [View Day 2](Daily%20Diary/Day2.md) |
-| 3 | 24 June 2026 | WordPress CMS Architecture – Admin Dashboard, Pages vs. Posts & Responsive Themes | [View Day 3](Daily%20Diary/Day3.md) |
+| 3 | 24 June 2026 | WordPress – Admin Dashboard, Pages vs. Posts & Responsive Themes | [View Day 3](Daily%20Diary/Day3.md) |
 | 4 | 25 June 2026 | WordPress Plugin Ecosystem & On-Page SEO Configuration Using Yoast SEO | [View Day 4](Daily%20Diary/Day4.md) |
 | 5 | 26 June 2026 | SEO Fundamentals & Healthcare Keyword Research Using Ubersuggest, Semrush and AI Prompts | [View Day 5](Daily%20Diary/Day5.md) |
 | 6 | 29 June 2026 | On-Page SEO – Meta Titles, Descriptions, Heading Hierarchy, Internal Links & Image Alt Text | [View Day 6](Daily%20Diary/Day6.md) |
@@ -82,7 +82,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 11 | 06 July 2026 | AI-Assisted Healthcare Research, Business Listings & Patient-Related Q&A Topics | [View Day 11](Daily%20Diary/Day11.md) |
 | 12 | 07 July 2026 | Healthcare Content Marketing – Long-Form Articles, Blogs | [View Day 12](Daily%20Diary/Day12.md) |
 | 13 | 08 July 2026 | Off-Page SEO – Article Submission on External Publishing Platforms | [View Day 13](Daily%20Diary/Day13.md) |
-| 14 | 09 July 2026 | Web 2.0 Content Distribution & Backlink Profile Auditing | [View Day 14](Daily%20Diary/Day14.md) |
+| 14 | 09 July 2026 | Web Content Distribution & Backlink Profile Auditing | [View Day 14](Daily%20Diary/Day14.md) |
 | 15 | 10 July 2026 | Visual Marketing & Healthcare Graphic Design Using Canva | [View Day 15](Daily%20Diary/Day15.md) |
 | 16 | 13 July 2026 | Google Search Console – Website Verification & Search Performance Analysis | [View Day 16](Daily%20Diary/Day16.md) |
 | 17 | 14 July 2026 | Google Analytics 4 – Traffic Acquisition & Website Performance Analysis | [View Day 17](Daily%20Diary/Day17.md) |
