@@ -56,7 +56,7 @@ Researched healthcare-related keyword ideas and organized primary and secondary 
 
 ## Deliverable
 
-Initial keyword research notes and topic list.
+![SEO Keyword Research](day-05-keyword-research.jpg)
 
 ## Learning Outcome
 
