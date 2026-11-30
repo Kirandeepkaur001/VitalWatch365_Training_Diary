@@ -48,7 +48,7 @@ Worked on the reel's content and reviewed its visual presentation and message.
 
 ## Work Record
 
-Instagram and Facebook reel content focused on remote health monitoring.
+![Instagram and Facebook healthcare reel](day-21-social-media-reel.jpg)
 
 ## Learning Outcome
 
