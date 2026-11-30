@@ -41,7 +41,7 @@ Reviewed the country-based organic keyword data and recorded the available obser
 
 ## Work Record
 
-Geo-targeted organic keyword research notes containing the country-wise keyword observations.
+![Country-wise organic keyword research](day-19-country-wise-keyword-research.png)
 
 ## Recorded Semrush Snapshot
 
