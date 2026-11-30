@@ -46,7 +46,9 @@ Reviewed the social media and email marketing evidence and organized the final p
 
 ## Work Record
 
-X content evidence, Mailchimp email template and final training summary.
+![X (Twitter) brand communication](day-23-twitter-post.jpg)
+
+![Mailchimp email marketing template](day-23-email-marketing.jpg)
 
 ## Learning Outcome
 
