@@ -1,7 +1,7 @@
 
 # Day 4 – 25 June 2026 (Thursday)
 
-## WordPress Plugin Ecosystem & Essential On-Page SEO Configuration Using Yoast SEO
+## WordPress Plugin & Essential On-Page SEO Configuration Using Yoast SEO
 
 ---
 
@@ -52,7 +52,7 @@ Explored the Yoast SEO interface and documented the purpose of its main content 
 
 ## Deliverable
 
-Notes on WordPress plugins and Yoast SEO configuration.
+![Educational Lead Management](../day4-lead-management.jpg)
 
 ## Learning Outcome
 
