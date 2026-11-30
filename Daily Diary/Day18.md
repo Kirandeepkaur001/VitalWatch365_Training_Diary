@@ -44,18 +44,6 @@ The objective of Day 18 was to review the organic keyword visibility of VitalWat
 - Canva
 - Google Search
 
-## Individual Contribution
-
-Examined the domain analysis report and organized the infographic evidence for project documentation.
-
-## Work Record
-
-Semrush domain analysis observations and infographic promotion evidence.
-
-## Recorded Semrush Snapshot
-
-36 organic keywords in the United States database.
-
 ## Learning Outcome
 
 Learned how domain analysis tools provide an overview of organic keyword visibility and how visual content can support content promotion.
