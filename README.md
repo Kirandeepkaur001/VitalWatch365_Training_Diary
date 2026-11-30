@@ -85,7 +85,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 14 | 09 July 2026 | Web Content Distribution & Backlink Profile Auditing | [View Day 14](Daily%20Diary/Day14.md) |
 | 15 | 10 July 2026 | Visual Marketing & Healthcare Graphic Design Using Canva | [View Day 15](Daily%20Diary/Day15.md) |
 | 16 | 13 July 2026 | Google Search Console – Website Verification & Search Performance Analysis | [View Day 16](Daily%20Diary/Day16.md) |
-| 17 | 14 July 2026 | Google Analytics 4 – Traffic Acquisition & Website Performance Analysis | [View Day 17](Daily%20Diary/Day17.md) |
+| 17 | 14 July 2026 | Google Analytics – Traffic Acquisition & Website Performance Analysis | [View Day 17](Daily%20Diary/Day17.md) |
 | 18 | 15 July 2026 | Website SEO Audit Using Semrush & Infographic Promotion | [View Day 18](Daily%20Diary/Day18.md) |
 | 19 | 16 July 2026 | Geo-Targeted Healthcare Keyword Research – USA & International Search Visibility | [View Day 19](Daily%20Diary/Day19.md) |
 | 20 | 17 July 2026 | Google Ads Campaign Exploration, Advertising Formats & Project Documentation | [View Day 20](Daily%20Diary/Day20.md) |
