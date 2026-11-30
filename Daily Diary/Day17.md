@@ -55,7 +55,7 @@ Reviewed the analytics dashboard and documented the important website activity f
 
 ## Work Record
 
-Website traffic and organic visibility analysis notes containing the recorded analytics observations.
+![Google Analytics Dashboard](day-17-google-analytics.png)
 
 ## Recorded Analytics Snapshot
 
