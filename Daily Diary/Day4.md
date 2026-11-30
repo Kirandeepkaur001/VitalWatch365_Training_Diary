@@ -52,7 +52,7 @@ Explored the Yoast SEO interface and documented the purpose of its main content 
 
 ## Deliverable
 
-
+![Educational Lead Management](day-04-lead-management.jpg)
 
 ## Learning Outcome
 
