@@ -17,13 +17,7 @@ The objective of Day 8 was to understand how structured data and social metadata
 - Explored Schema.org, which provides standard formats for describing website content.
 - Learned how structured data helps search engines understand the information available on a webpage.
 
-### 2. Understanding JSON-LD
-
-- Learned the basic structure of JSON-LD markup.
-- Understood how JSON-LD is used to provide structured information about a webpage.
-- Explored its use for describing organizations, web pages and blog posts.
-
-### 3. Exploring Schema Types
+### 2. Exploring Schema Types
 
 Studied some schema types relevant to website content:
 
@@ -33,13 +27,13 @@ Studied some schema types relevant to website content:
 | WebPage | Provides information about a webpage. |
 | BlogPosting | Describes a blog article or post. |
 
-### 4. Reviewing Yoast SEO Schema Settings
+### 3. Reviewing Yoast SEO Schema Settings
 
 - Explored the schema settings available through Yoast SEO.
 - Understood how SEO plugins help manage structured information.
 - Learned that schema information should accurately represent the actual webpage content.
 
-### 5. Understanding Social Metadata
+### 4. Understanding Social Metadata
 
 - Studied Open Graph metadata.
 - Explored important properties such as title, description, image and URL.
@@ -55,10 +49,6 @@ Studied some schema types relevant to website content:
 ## Individual Contribution
 
 Reviewed the schema settings and prepared notes on structured data and social metadata.
-
-## Work Record
-
-Notes explaining JSON-LD, important schema types, Open Graph properties and social metadata settings.
 
 ## Learning Outcome
 
