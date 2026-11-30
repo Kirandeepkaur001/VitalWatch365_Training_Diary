@@ -72,7 +72,7 @@ The following table provides access to the day-wise activities, practical work, 
 | 1 | 22 June 2026 | Industrial Training Orientation, Organizational Overview & Fundamentals of Digital Marketing Plus AI | [View Day 1](Daily%20Diary/Day1.md) |
 | 2 | 23 June 2026 | Live Project Onboarding – VitalWatch365 & Baseline Website SEO Audit Using SEOquake | [View Day 2](Daily%20Diary/Day2.md) |
 | 3 | 24 June 2026 | WordPress – Admin Dashboard, Pages vs. Posts & Responsive Themes | [View Day 3](Daily%20Diary/Day3.md) |
-| 4 | 25 June 2026 | WordPress Plugin Ecosystem & On-Page SEO Configuration Using Yoast SEO | [View Day 4](Daily%20Diary/Day4.md) |
+| 4 | 25 June 2026 | WordPress Plugin & On-Page SEO Configuration Using Yoast SEO | [View Day 4](Daily%20Diary/Day4.md) |
 | 5 | 26 June 2026 | SEO Fundamentals & Healthcare Keyword Research Using Ubersuggest, Semrush and AI Prompts | [View Day 5](Daily%20Diary/Day5.md) |
 | 6 | 29 June 2026 | On-Page SEO – Meta Titles, Descriptions, Heading Hierarchy, Internal Links & Image Alt Text | [View Day 6](Daily%20Diary/Day6.md) |
 | 7 | 30 June 2026 | Technical SEO – Canonical Tags, Robots.txt & XML Sitemaps | [View Day 7](Daily%20Diary/Day7.md) |
