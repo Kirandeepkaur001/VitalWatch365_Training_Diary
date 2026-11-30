@@ -51,7 +51,7 @@ Reviewed the search performance dashboard and recorded the available metrics and
 
 ## Work Record
 
-Search performance analysis notes containing the available Search Console metrics and AI-assisted research prompts.
+![Google Search Console Performance](day-16-search-console-performance.png)
 
 ## Recorded Three-Month Performance Snapshot
 
