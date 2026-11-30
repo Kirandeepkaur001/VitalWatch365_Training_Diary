@@ -58,7 +58,7 @@ Explored campaign formats and organized the available campaign setup evidence.
 
 ## Work Record
 
-Google Ads campaign exploration notes and advertisement preview evidence.
+![Google Ads campaign setup and advertisement previews](day-20-google-ads-campaign-previews.jpg)
 
 ## Learning Outcome
 
