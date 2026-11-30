@@ -1,7 +1,7 @@
 
 # Day 17 – 14 July 2026 (Tuesday)
 
-## Google Analytics 4 – Traffic Acquisition & Website Performance Analysis
+## Google Analytics – Traffic Acquisition & Website Performance Analysis
 
 ---
 
