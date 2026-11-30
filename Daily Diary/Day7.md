@@ -57,7 +57,7 @@ Examined the technical SEO information and documented the sitemap and robots.txt
 
 ## Deliverable
 
-Technical SEO review notes and sitemap/robots.txt evidence.
+![XML Sitemap](day-07-xml-sitemap.jpg)
 
 ## Learning Outcome
 
