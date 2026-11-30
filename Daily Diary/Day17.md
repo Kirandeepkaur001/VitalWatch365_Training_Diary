@@ -57,13 +57,6 @@ Reviewed the analytics dashboard and documented the important website activity f
 
 ![Google Analytics Dashboard](day-17-google-analytics.png)
 
-## Recorded Analytics Snapshot
-
-- Active Users: 539
-- Events: 12K
-
-*These figures represent the last-month view recorded in the project report.*
-
 ## Learning Outcome
 
 Understood how analytics helps review website activity and how SEO research tools provide additional estimates of organic keyword visibility.
