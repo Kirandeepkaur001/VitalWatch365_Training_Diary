@@ -64,7 +64,7 @@ Reviewed the purpose of important on-page SEO elements and documented the websit
 
 ## Deliverable
 
-On-page SEO review notes and supporting website evidence.
+![Meta Title and Description](day-06-meta-title-description.jpg)
 
 ## Learning Outcome
 
