@@ -1,7 +1,7 @@
 
 # Day 14 – 09 July 2026 (Thursday)
 
-## Web 2.0 Content Distribution & Off-Page Backlink Profile Auditing
+## Web Content Distribution & Off-Page Backlink Profile Auditing
 
 ---
 
@@ -54,7 +54,7 @@ Organized platform metrics and maintained the Off-Page SEO research records.
 
 ## Work Record
 
-An updated backlink research and tracking sheet containing platform details, available metrics and live URLs.
+![Backlink Research and Tracking Sheet](day-14-backlink-tracking.jpg)
 
 ## Learning Outcome
 
