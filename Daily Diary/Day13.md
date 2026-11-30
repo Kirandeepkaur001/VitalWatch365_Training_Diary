@@ -49,7 +49,7 @@ Worked on research, content preparation and publishing of the healthcare-related
 ## Work Record
 
 A published Medium article titled **"How Can I Choose a Care Plan Management Service for My Healthcare Facility?"**
-![Healthcare Content Outline](day-12-content-outline.jpg)
+![Healthcare Content Outline](day-12-content-outline.png)
 
 ## Learning Outcome
 
