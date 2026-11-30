@@ -46,7 +46,7 @@ Worked on the infographic's content arrangement and visual presentation.
 
 ## Work Record
 
-A VitalWatch365 infographic titled **"10 Things You Should Know About VitalWatch365".**
+![VitalWatch365 Infographic](day-15-vitalwatch365-infographic.jpeg)
 
 ## Learning Outcome
 
