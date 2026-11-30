@@ -1,7 +1,7 @@
 
 # Day 22 – 21 July 2026 (Tuesday)
 
-## LinkedIn Marketing, Professional Brand Communication & B2B Carousel Design
+## LinkedIn Marketing, Professional Brand Communication & Carousel Design
 
 ---
 
@@ -47,7 +47,7 @@ Worked on the carousel content arrangement and visual structure.
 
 ## Work Record
 
-A seven-page LinkedIn carousel and its recorded performance evidence.
+![LinkedIn marketing carousel](day-22-linkedin-carousel.jpg)
 
 ## Recorded Observation
 
