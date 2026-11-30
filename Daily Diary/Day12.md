@@ -54,7 +54,7 @@ Prepared and organized healthcare content ideas and research prompts for article
 
 ## Work Record
 
-![Healthcare Content Outline](day-12-content-outline.jpg)
+![Healthcare Content Outline](day-12-content-outline.png)
 
 ## Learning Outcome
 
